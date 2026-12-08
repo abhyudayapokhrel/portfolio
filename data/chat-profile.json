@@ -1,0 +1,476 @@
+{
+  "name": "Abhyudaya Pokhrel",
+  "headline": "Computer Engineering student at Kathmandu University building practical tools for people and the planet.",
+  "location": "Dhulikhel, Kavre / Kathmandu, Nepal",
+  "about": "Curious about computers, people, and the peculiar ways the world works. I build software, explore applied AI, tinker with systems, and dabble in science, philosophy, and the arts.",
+  "education": [
+    {
+      "level": "Bachelor of Engineering in Computer Engineering",
+      "institution": "Kathmandu University",
+      "period": "Expected 2028",
+      "coursework": {
+        "computerEngineering": [
+          "Digital Logic",
+          "Digital Electronics",
+          "Electronics Engineering",
+          "Microprocessors & Assembly Language"
+        ],
+        "computerSystems": [
+          "Data Structures & Algorithms",
+          "Object-Oriented Programming",
+          "Computer Programming",
+          "Database Management Systems",
+          "Communication & Networking"
+        ],
+        "engineeringMathematics": [
+          "Calculus & Linear Algebra",
+          "Discrete Mathematics",
+          "Statistics & Probability",
+          "Differential Equations",
+          "Numerical Methods"
+        ],
+        "engineeringFoundations": [
+          "Engineering Projects",
+          "Engineering Drawing"
+        ]
+      }
+    },
+    {
+      "level": "High School",
+      "institution": "Khwopa Secondary School",
+      "period": "2022–2024"
+    },
+    {
+      "level": "Secondary School",
+      "institution": "Deep English Secondary School",
+      "period": "2009–2022"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Machine Translation Intern",
+      "organization": "Information and Language Processing Research Lab",
+      "period": "Jul 2026 – Oct 2026",
+      "summary": "Three-month internship under the Machine Translation research theme. Contributed to a trilingual Nepali–English–Tamang machine translation project and am continuing the research and co-authoring a paper."
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "C/C++", "JavaScript", "SQL"],
+    "machineLearningAndData": ["PyTorch", "TensorFlow", "Scikit-Learn", "NumPy", "Pandas", "Matplotlib"],
+    "webSystemsAndTools": ["Flask", "React", "Flutter", "FastAPI", "Node/Express", "Prisma", "PostgreSQL", "SQLAlchemy", "Streamlit", "PyDeck", "Git", "GitHub", "Jupyter"],
+    "softSkills": ["Team Collaboration", "Technical Communication", "Problem Solving"]
+  },
+  "projects": [
+    {
+      "name": "Mikha: Your Legal Eye",
+      "status": "In progress (2026)",
+      "tags": ["Flask", "Gemma", "RAG", "edge-tts"],
+      "description": "Transcribes photographed Nepali legal documents, splits them into numbered clauses, checks each against the Labour Act 2017 and National Civil Code 2017 via embedding-based retrieval, and streams plain-language explanations with risk flags, citations, text-to-speech, and Q&A."
+    },
+    {
+      "name": "doc2tex",
+      "status": "Open source · 56+ GitHub stars, 6 forks",
+      "tags": ["Open source", "LaTeX", "DOCX"],
+      "description": "Co-created open-source DOCX ↔ LaTeX converter that preserves tables, images, equations, and multilingual content."
+    },
+    {
+      "name": "Lucid: Multimodal Mental Health Screening",
+      "status": "Research (2026)",
+      "tags": ["React", "FastAPI", "Node/Express", "Prisma", "PostgreSQL", "Whisper", "MentalBERT", "Wav2Vec2"],
+      "description": "End-to-end screening platform that transcribes spoken reflections with Whisper and fuses MentalBERT text embeddings with Wav2Vec2 audio embeddings to classify condition, likely trigger, and depression risk level."
+    },
+    {
+      "name": "VanRakshya: Forest Conservation",
+      "status": "Finalist · LOCUS Hack-a-Week 2026",
+      "tags": ["Python", "PyTorch", "Streamlit", "PyDeck"],
+      "description": "Multimodal AI system detecting wildfires, illegal logging, and poaching from drone and CCTV feeds, paired with a dual-model audio classifier for chainsaws and gunshots and an interactive ranger-dispatch threat map."
+    },
+    {
+      "name": "RiskMapper",
+      "status": "Finalist · Infinity Codewave Hackathon",
+      "tags": ["Simulation", "Resilience"],
+      "description": "Cascading earthquake-risk simulation for Kathmandu with evacuation-route planning."
+    },
+    {
+      "name": "ChitraDartaa",
+      "status": "Built",
+      "tags": ["YOLO", "Flask", "Civic tech"],
+      "description": "Civic issue reporting app with GPS-tagged images, YOLO-based issue detection, and a Flask dashboard."
+    },
+    {
+      "name": "XRAI",
+      "status": "KU Hackfest 2025",
+      "tags": ["Healthcare", "Computer Vision"],
+      "description": "Healthcare AI tool for rapid chest X-ray screening in rural clinics, built for KU Hackfest 2025."
+    },
+    {
+      "name": "GameVault",
+      "status": "Built",
+      "tags": ["C++", "ENet", "Multiplayer"],
+      "description": "C++ mini-game arcade featuring Snake, Pong, and Space Invaders with real-time multiplayer over ENet."
+    },
+    {
+      "name": "e-Badapatra",
+      "status": "2nd Runner-up · ITMEET 2025 Idea Pitching",
+      "tags": ["Civic tech", "Public service"],
+      "description": "Digital public-service concept pitched at ITMEET 2025 Idea Pitching."
+    }
+  ],
+  "leadershipAndAwards": [
+    "Vice President of the Kathmandu University Computer Club (KUCC, 2026–present); previously Executive Member (2025–2026).",
+    "Winner of Build with Gemma: Margadarshan (Google DeepMind and Kaggle hackathon) with Mikha.",
+    "2nd Runner-up at ITMEET 2025 Idea Pitching with the e-Badapatra concept.",
+    "Finalist at LOCUS Hack-a-Week 2026 with VanRakshya.",
+    "Finalist at Infinity Codewave Hackathon with RiskMapper.",
+    "Competed at KU Hackfest 2025 with XRAI (XR-AI)."
+  ],
+  "media": {
+    "films": {
+      "currentlyWatching": "Perfect Days — quiet routines, small details, a good kind of pause.",
+      "other": ["films I liked this year", "slow cinema and city stories", "short films with long afterthoughts"]
+    },
+    "music": {
+      "currentlyListening": "late night coding playlist — lo-fi, ambient, and whatever keeps the build moving.",
+      "other": ["instrumental music for deep work", "songs that make the walk home better"]
+    },
+    "books": {
+      "currentlyReading": "The Creative Act — notes on attention, practice, and making things.",
+      "other": ["books about systems and people", "essays I want to return to"]
+    }
+  },
+  "contact": {
+    "email": "abhyudayapokhrel23@gmail.com",
+    "github": "https://github.com/abhyudayapokhrel",
+    "linkedin": "https://linkedin.com/in/abhyudaya-pokhrel",
+    "instagram": "https://instagram.com/abhyudayapokhrel",
+    "resume": "assets/resume.pdf"
+  },
+  "rules": [
+    {
+      "id": "mikha",
+      "priority": 1,
+      "phrases": ["legal eye", "legal project", "labour act", "civil code", "nepali legal"],
+      "keywords": ["mikha", "clause", "clauses", "gemma", "rag", "edge-tts", "tts"],
+      "response": "Mikha: Your Legal Eye is an in-progress legal-tech project built with Flask, Gemma, RAG, and edge-tts. It transcribes photographed Nepali legal documents, checks numbered clauses against the Labour Act 2017 and National Civil Code 2017, and streams plain-language explanations with risk flags, citations, TTS, and Q&A. It won Build with Gemma: Margadarshan."
+    },
+    {
+      "id": "doc2tex",
+      "priority": 1,
+      "phrases": ["open source", "docx to latex", "github stars"],
+      "keywords": ["doc2tex", "docx", "latex", "converter", "forks"],
+      "response": "doc2tex is an open-source DOCX ↔ LaTeX converter I co-created. It preserves tables, images, equations, and multilingual content, and has 56+ GitHub stars and 6 forks.",
+      "link": {
+        "text": "View on GitHub",
+        "url": "https://github.com/abhyudayapokhrel"
+      }
+    },
+    {
+      "id": "lucid",
+      "priority": 1,
+      "phrases": ["mental health", "spoken reflection", "depression risk"],
+      "keywords": ["lucid", "whisper", "mentalbert", "wav2vec2", "prisma", "fastapi", "screening"],
+      "response": "Lucid is a multimodal mental health screening platform that transcribes spoken reflections with Whisper and fuses MentalBERT text embeddings with Wav2Vec2 audio embeddings to classify condition, likely trigger, and depression risk level. I built the FastAPI inference server, Node/Express + Prisma/PostgreSQL API, and React frontend."
+    },
+    {
+      "id": "vanrakshya",
+      "priority": 1,
+      "phrases": ["forest conservation", "illegal logging", "threat map", "locus hack"],
+      "keywords": ["vanrakshya", "forest", "wildfire", "wildfires", "conservation", "poaching", "chainsaw", "gunshots", "drone", "cctv", "pydeck", "streamlit", "ranger"],
+      "response": "VanRakshya is a multimodal AI forest-conservation system that detects wildfires, illegal logging, and poaching from drone and CCTV feeds. It includes a dual-model audio classifier for chainsaws and gunshots plus a Streamlit + PyDeck threat map for one-click ranger dispatch, and was a LOCUS Hack-a-Week 2026 finalist."
+    },
+    {
+      "id": "riskmapper",
+      "priority": 1,
+      "phrases": ["earthquake risk", "evacuation route", "infinity codewave"],
+      "keywords": ["riskmapper", "earthquake", "evacuation", "cascading", "codewave", "simulation"],
+      "response": "RiskMapper is a cascading earthquake-risk simulation for Kathmandu with evacuation-route planning. It was a finalist at the Infinity Codewave Hackathon."
+    },
+    {
+      "id": "chitradartaa",
+      "priority": 1,
+      "phrases": ["civic issue", "gps tagged"],
+      "keywords": ["chitradartaa", "civic", "yolo", "gps", "reporting"],
+      "response": "ChitraDartaa is a civic issue reporting app with GPS-tagged images, YOLO-based issue detection, and a Flask dashboard."
+    },
+    {
+      "id": "xrai",
+      "priority": 1,
+      "phrases": ["chest x ray", "x ray", "rural clinics", "ku hackfest"],
+      "keywords": ["xrai", "xr-ai", "xray", "hackfest", "radiology", "healthcare"],
+      "response": "XRAI (XR-AI) is a healthcare AI tool for rapid chest X-ray screening in rural clinics, built for KU Hackfest 2025."
+    },
+    {
+      "id": "gamevault",
+      "priority": 1,
+      "phrases": ["space invaders", "mini game", "real time multiplayer"],
+      "keywords": ["gamevault", "arcade", "multiplayer", "snake", "pong", "enet", "game", "games"],
+      "response": "GameVault is a C++ mini-game arcade featuring Snake, Pong, and Space Invaders with real-time multiplayer over ENet."
+    },
+    {
+      "id": "ebadapatra",
+      "priority": 1,
+      "phrases": ["idea pitching", "public service", "itmeet 2025"],
+      "keywords": ["ebadapatra", "e-badapatra", "badapatra", "itmeet", "pitch", "pitching"],
+      "response": "e-Badapatra is a digital public-service concept I presented at ITMEET 2025 Idea Pitching, where it placed 2nd Runner-up."
+    },
+    {
+      "id": "experience",
+      "priority": 1,
+      "phrases": ["machine translation", "research lab", "research paper", "work experience", "language processing"],
+      "keywords": ["intern", "internship", "experience", "translation", "tamang", "nepali", "research", "paper", "ilprl"],
+      "response": "I completed a Machine Translation Internship at the Information and Language Processing Research Lab (Jul–Oct 2026), contributing to a trilingual Nepali–English–Tamang machine translation project. I’m continuing the research and co-authoring a paper on it."
+    },
+    {
+      "id": "coursework",
+      "priority": 1,
+      "phrases": ["relevant coursework", "what courses", "what subjects"],
+      "keywords": ["coursework", "courses", "subjects", "syllabus", "curriculum"],
+      "response": "My Computer Engineering coursework covers Digital Logic, Electronics, Microprocessors & Assembly, Data Structures & Algorithms, OOP, DBMS, Communication & Networking, Calculus & Linear Algebra, Discrete Math, Statistics & Probability, Differential Equations, and Numerical Methods."
+    },
+    {
+      "id": "schools",
+      "priority": 1,
+      "phrases": ["high school", "secondary school", "deep english", "khwopa secondary"],
+      "keywords": ["khwopa", "school", "schools"],
+      "response": "Before Kathmandu University, I completed High School at Khwopa Secondary School (2022–2024) and Secondary School at Deep English Secondary School (2009–2022)."
+    },
+    {
+      "id": "education",
+      "priority": 0.5,
+      "phrases": ["kathmandu university", "computer engineering", "expected graduation", "when do you graduate"],
+      "keywords": ["education", "university", "degree", "study", "studying", "studies", "college", "major", "bachelor", "bachelors", "graduate", "graduation", "2028", "ku"],
+      "response": "I’m pursuing a Bachelor of Engineering in Computer Engineering at Kathmandu University (expected 2028). Before that, I attended Khwopa Secondary School (2022–2024) and Deep English Secondary School (2009–2022)."
+    },
+    {
+      "id": "skills",
+      "priority": 0.5,
+      "phrases": ["tech stack", "programming languages", "machine learning", "web development", "soft skills"],
+      "keywords": ["skill", "skills", "tech", "stack", "technology", "technologies", "language", "languages", "tools", "framework", "frameworks", "python", "cpp", "c++", "javascript", "sql", "pytorch", "tensorflow", "scikit", "numpy", "pandas", "matplotlib", "flask", "react", "flutter", "postgresql", "sqlalchemy", "git", "jupyter"],
+      "response": "I work with Python, C/C++, JavaScript, and SQL; ML/data tools including PyTorch, TensorFlow, Scikit-Learn, NumPy, Pandas, and Matplotlib; and web/systems tools such as Flask, React, Flutter, FastAPI, Node/Express, Prisma, PostgreSQL, SQLAlchemy, Git, and Jupyter."
+    },
+    {
+      "id": "leadershipAndAwards",
+      "priority": 0.5,
+      "phrases": ["build with gemma", "vice president", "executive member", "computer club", "google deepmind"],
+      "keywords": ["award", "awards", "achievement", "achievements", "competition", "competitions", "hackathon", "hackathons", "club", "leadership", "kucc", "margadarshan", "kaggle", "deepmind", "winner", "finalist", "president"],
+      "response": "I’m Vice President of the Kathmandu University Computer Club (2026–present; previously Executive Member 2025–2026). Highlights include winning Build with Gemma: Margadarshan (with Mikha), placing 2nd Runner-up at ITMEET 2025 Idea Pitching (e-Badapatra), and reaching the finals at LOCUS Hack-a-Week 2026 (VanRakshya) and Infinity Codewave (RiskMapper)."
+    },
+    {
+      "id": "resume",
+      "priority": 1,
+      "phrases": ["view resume", "download resume", "see your cv"],
+      "keywords": ["resume", "cv", "pdf"],
+      "response": "You can view or download my resume PDF directly.",
+      "link": {
+        "text": "Open resume PDF",
+        "url": "assets/resume.pdf"
+      }
+    },
+    {
+      "id": "contact",
+      "priority": 0.5,
+      "phrases": ["contact you", "reach you", "get in touch", "work together"],
+      "keywords": ["contact", "email", "mail", "reach", "hire", "collaborate", "collaboration", "message"],
+      "response": "For thoughtful collaborations, research, or project ideas, email me at abhyudayapokhrel23@gmail.com.",
+      "link": {
+        "text": "Send an email",
+        "url": "mailto:abhyudayapokhrel23@gmail.com"
+      }
+    },
+    {
+      "id": "github",
+      "priority": 0.8,
+      "phrases": ["source code", "open source"],
+      "keywords": ["github", "repo", "repos", "repository", "repositories"],
+      "response": "You can find my projects and open-source code on GitHub.",
+      "link": {
+        "text": "Open my GitHub",
+        "url": "https://github.com/abhyudayapokhrel"
+      }
+    },
+    {
+      "id": "linkedin",
+      "priority": 0.8,
+      "phrases": [],
+      "keywords": ["linkedin"],
+      "response": "You can connect with me on LinkedIn.",
+      "link": {
+        "text": "Open my LinkedIn",
+        "url": "https://linkedin.com/in/abhyudaya-pokhrel"
+      }
+    },
+    {
+      "id": "instagram",
+      "priority": 0.8,
+      "phrases": ["social media"],
+      "keywords": ["instagram", "ig", "socials"],
+      "response": "You can find me on Instagram @abhyudayapokhrel, as well as GitHub and LinkedIn.",
+      "link": {
+        "text": "Open my Instagram",
+        "url": "https://instagram.com/abhyudayapokhrel"
+      }
+    },
+    {
+      "id": "location",
+      "priority": 0.5,
+      "phrases": ["where are you", "where do you live", "based in"],
+      "keywords": ["where", "location", "based", "nepal", "kathmandu", "dhulikhel", "kavre"],
+      "response": "I’m based in Dhulikhel, Kavre / Kathmandu, Nepal, where I study Computer Engineering at Kathmandu University."
+    },
+    {
+      "id": "about",
+      "priority": 0.4,
+      "phrases": ["about me", "about you", "who are you", "tell me about you", "tell me about yourself", "what do you do", "your name", "who is abhyudaya"],
+      "keywords": ["abhyudaya", "pokhrel", "yourself", "bio", "name", "intro", "introduce"],
+      "response": "I’m Abhyudaya Pokhrel, a Computer Engineering student at Kathmandu University in Nepal. I build practical tools for people and the planet, and explore applied AI, systems, science, philosophy, and the arts."
+    },
+    {
+      "id": "notes",
+      "priority": 0.5,
+      "phrases": ["writing lately", "what are you writing", "your notes", "your blog"],
+      "keywords": ["writing", "write", "wrote", "notes", "note", "blog", "essays", "articles"],
+      "response": "I keep 8 short notes on my desk about rebuilding this site as a workspace, linking notes, minimal UI, late-night playlists, films, tiny agents, and keyboard-first habits.",
+      "link": {
+        "text": "Browse my notes",
+        "url": "note.html#hello-world"
+      }
+    },
+    {
+      "id": "keyboard",
+      "priority": 0.8,
+      "phrases": ["command palette", "keyboard first", "keyboard shortcut", "search notes"],
+      "keywords": ["keyboard", "shortcut", "shortcuts", "palette", "esc", "slash"],
+      "response": "The desk workspace is built keyboard-first: press `/` anywhere (outside a text box) to open the note search palette, arrow keys + Enter to jump to a note, and `Esc` to close it.",
+      "link": {
+        "text": "Read keyboard first",
+        "url": "note.html#keyboard-first"
+      }
+    },
+    {
+      "id": "graph",
+      "priority": 0.7,
+      "phrases": ["knowledge graph", "show me the graph", "note graph"],
+      "keywords": ["graph", "nodes", "connections"],
+      "response": "The graph view maps how my notes and tags connect. You can drag nodes around, zoom, toggle tags, or switch to the list view.",
+      "link": {
+        "text": "Open the graph",
+        "url": "graph.html"
+      }
+    },
+    {
+      "id": "desk",
+      "priority": 0.7,
+      "phrases": ["your desk", "my desk", "personal workspace", "desk lamp"],
+      "keywords": ["desk", "workspace", "lamp", "tabs"],
+      "response": "My desk is a calm workspace index with four surfaces—notes, graph, media, and chat—plus a pull-cord desk lamp to toggle light and dark themes.",
+      "link": {
+        "text": "Open my desk",
+        "url": "desk.html"
+      }
+    },
+    {
+      "id": "music",
+      "priority": 0.7,
+      "phrases": ["listen to", "late night", "coding playlist"],
+      "keywords": ["listen", "listening", "music", "playlist", "songs", "lo-fi", "lofi", "ambient", "spotify"],
+      "response": "I’m currently listening to my late night coding playlist—mostly lo-fi, ambient, instrumental tracks for deep work, and the occasional guilty pleasure.",
+      "link": {
+        "text": "Visit the media page",
+        "url": "media.html"
+      }
+    },
+    {
+      "id": "films",
+      "priority": 0.7,
+      "phrases": ["perfect days", "good films", "slow cinema"],
+      "keywords": ["film", "films", "movie", "movies", "watch", "watching", "cinema"],
+      "response": "I’m currently watching Perfect Days (quiet routines, small details, a good kind of pause) and keeping a short, spoiler-free list of films I liked this year.",
+      "link": {
+        "text": "See the film notes",
+        "url": "note.html#films-2026"
+      }
+    },
+    {
+      "id": "books",
+      "priority": 0.7,
+      "phrases": ["creative act", "currently reading", "what are you reading"],
+      "keywords": ["book", "books", "read", "reading", "author"],
+      "response": "I’m currently reading The Creative Act (notes on attention, practice, and making things), alongside books about systems and people and essays I want to return to.",
+      "link": {
+        "text": "Visit the media page",
+        "url": "media.html"
+      }
+    },
+    {
+      "id": "media",
+      "priority": 0.4,
+      "phrases": ["current rotation"],
+      "keywords": ["media", "queue", "rotation"],
+      "response": "My media page tracks what’s in my current rotation: watching Perfect Days, listening to a late night coding playlist, and reading The Creative Act.",
+      "link": {
+        "text": "Open media page",
+        "url": "media.html"
+      }
+    },
+    {
+      "id": "design",
+      "priority": 0.6,
+      "phrases": ["so gray", "so grey", "dark ui", "dark mode", "light mode", "color scheme"],
+      "keywords": ["gray", "grey", "color", "colour", "colors", "design", "theme", "periwinkle", "aesthetic"],
+      "response": "The workspace keeps color minimal: neutral grays with a single periwinkle accent (and a warm paper / deep teal palette on the desk with a pull-cord lamp)—fewer colors, fewer decisions.",
+      "link": {
+        "text": "Read dark ui, one accent",
+        "url": "note.html#dark-ui"
+      }
+    },
+    {
+      "id": "bot",
+      "priority": 0.5,
+      "phrases": ["how do you work", "rule based", "tiny agent", "are you an ai"],
+      "keywords": ["bot", "agent", "chatbot", "api", "llm", "fast"],
+      "response": "I’m a fast, local rule-based bot running entirely in your browser over a JSON profile built from Abhyudaya’s website and resume—no external API or model calls needed."
+    },
+    {
+      "id": "projects",
+      "priority": 0.2,
+      "phrases": ["your projects", "what have you built", "selected work", "what did you build"],
+      "keywords": ["project", "projects", "portfolio", "work", "built", "apps"],
+      "response": "I build applied AI, useful interfaces, and systems. Key projects include Mikha (Nepali legal-doc assistant), doc2tex (DOCX ↔ LaTeX), Lucid (multimodal mental health screening), VanRakshya (forest conservation), RiskMapper, ChitraDartaa, XRAI, and GameVault. Ask about any one of them for details!",
+      "link": {
+        "text": "Back to portfolio",
+        "url": "index.html#projects"
+      }
+    },
+    {
+      "id": "help",
+      "priority": -0.5,
+      "phrases": ["what can i ask", "what can you do", "what do you know"],
+      "keywords": ["help", "topics", "options", "menu"],
+      "response": "You can ask me about Abhyudaya’s projects (like Mikha, doc2tex, Lucid, VanRakshya), studies and coursework, research internship, skills, awards, resume, notes, media rotation, or contact links."
+    },
+    {
+      "id": "greeting",
+      "priority": -1,
+      "phrases": ["good morning", "good afternoon", "good evening", "how are you"],
+      "keywords": ["hi", "hello", "hey", "yo", "sup", "greetings"],
+      "response": "Hey! I’m Abhyudaya’s tiny rule-based bot. Ask me about my projects, studies, skills, research, media rotation, or how to get in touch."
+    },
+    {
+      "id": "thanks",
+      "priority": -1,
+      "phrases": ["thank you", "thanks a lot"],
+      "keywords": ["thanks", "thank", "thx", "cool", "nice", "awesome"],
+      "response": "Glad to help! Let me know if you want to know about any project, skill, or note."
+    },
+    {
+      "id": "goodbye",
+      "priority": -1,
+      "phrases": ["see you", "good bye"],
+      "keywords": ["bye", "goodbye", "later", "cya"],
+      "response": "See you around! Feel free to explore the rest of the desk or portfolio."
+    }
+  ],
+  "fallback": {
+    "response": "I’m a fast, rule-based bot and didn’t catch a match for that. Try asking about a specific project (Mikha, doc2tex, Lucid, VanRakshya), my studies, skills, research, media, notes, or contact details."
+  }
+}
