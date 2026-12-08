@@ -329,10 +329,10 @@
       "priority": 0.5,
       "phrases": ["writing lately", "what are you writing", "your notes", "your blog"],
       "keywords": ["writing", "write", "wrote", "notes", "note", "blog", "essays", "articles"],
-      "response": "I keep 8 short notes on my desk about rebuilding this site as a workspace, linking notes, minimal UI, late-night playlists, films, tiny agents, and keyboard-first habits.",
+      "response": "You can view all the notes I’ve kept in the notes showcase on my desk.",
       "link": {
-        "text": "Browse my notes",
-        "url": "note.html#hello-world"
+        "text": "Open notes showcase",
+        "url": "notes.html"
       }
     },
     {
@@ -342,8 +342,8 @@
       "keywords": ["keyboard", "shortcut", "shortcuts", "palette", "esc", "slash"],
       "response": "The desk workspace is built keyboard-first: press `/` anywhere (outside a text box) to open the note search palette, arrow keys + Enter to jump to a note, and `Esc` to close it.",
       "link": {
-        "text": "Read keyboard first",
-        "url": "note.html#keyboard-first"
+        "text": "Open notes showcase",
+        "url": "notes.html"
       }
     },
     {
@@ -384,10 +384,10 @@
       "priority": 0.7,
       "phrases": ["perfect days", "good films", "slow cinema"],
       "keywords": ["film", "films", "movie", "movies", "watch", "watching", "cinema"],
-      "response": "I’m currently watching Perfect Days (quiet routines, small details, a good kind of pause) and keeping a short, spoiler-free list of films I liked this year.",
+      "response": "I’m currently watching Perfect Days (quiet routines, small details, a good kind of pause) and tracking films on my media page.",
       "link": {
-        "text": "See the film notes",
-        "url": "note.html#films-2026"
+        "text": "Visit the media page",
+        "url": "media.html"
       }
     },
     {
@@ -417,10 +417,10 @@
       "priority": 0.6,
       "phrases": ["so gray", "so grey", "dark ui", "dark mode", "light mode", "color scheme"],
       "keywords": ["gray", "grey", "color", "colour", "colors", "design", "theme", "periwinkle", "aesthetic"],
-      "response": "The workspace keeps color minimal: neutral grays with a single periwinkle accent (and a warm paper / deep teal palette on the desk with a pull-cord lamp)—fewer colors, fewer decisions.",
+      "response": "The workspace keeps color minimal: warm paper tones in light mode and deep teal in dark mode, toggled with a pull-cord desk lamp—fewer colors, fewer decisions.",
       "link": {
-        "text": "Read dark ui, one accent",
-        "url": "note.html#dark-ui"
+        "text": "Open my desk",
+        "url": "desk.html"
       }
     },
     {

@@ -1,8 +1,8 @@
 (()=>{
-const cv=document.getElementById('cv'),ctx=cv.getContext('2d'),NT=NOTES,tags=[...new Set(NT.flatMap(n=>n.tags))];
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d'),NT=NOTES,tags=[...new Set(NT.flatMap(n=>n.tags||[]))];
 const nodes=[...NT.map(n=>({id:n.slug,label:n.title,t:'n',href:'note.html#'+n.slug})),...tags.map(t=>({id:'#'+t,label:'#'+t,t:'t'}))];
 const ix=Object.fromEntries(nodes.map((n,i)=>[n.id,i])),E=[];
-NT.forEach(n=>{n.tags.forEach(t=>E.push([ix[n.slug],ix['#'+t],1]));(n.links||[]).forEach(l=>ix[l]!=null&&E.push([ix[n.slug],ix[l],0]))});
+NT.forEach(n=>{(n.tags||[]).forEach(t=>E.push([ix[n.slug],ix['#'+t],1]));(n.links||[]).forEach(l=>ix[l]!=null&&E.push([ix[n.slug],ix[l],0]))});
 nodes.forEach((n,i)=>{const a=i*2.4;n.x=Math.cos(a)*(40+i*8);n.y=Math.sin(a)*(40+i*8);n.vx=n.vy=0});
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 let show=true,k=1,ox=0,oy=0,W=0,H=0,hov=null,drag=null,al=1,moved=false;
@@ -13,6 +13,7 @@ function step(){al*=.985;const V=nodes.filter(vis);
  for(const n of V){if(n===drag)continue;n.vx*=.8;n.vy*=.8;n.x+=n.vx;n.y+=n.vy}}
 const sx=x=>W/2+ox+x*k,sy=y=>H/2+oy+y*k;
 function draw(){const r=devicePixelRatio||1;ctx.setTransform(r,0,0,r,0,0);ctx.clearRect(0,0,W,H);
+ if(!nodes.length){ctx.font='13px "IBM Plex Mono",monospace';ctx.fillStyle=css('--text-muted');ctx.textAlign='center';ctx.fillText('no notes kept yet',W/2,H/2);return}
  const hn=hov?nb(hov):null;
  for(const[i,j]of E){const a=nodes[i],b=nodes[j];if(!vis(a)||!vis(b))continue;const on=hov&&(a===hov||b===hov);
   ctx.strokeStyle=on?css('--accent'):css('--edge');ctx.globalAlpha=on?1:.7;ctx.lineWidth=on?1.5:1;ctx.beginPath();ctx.moveTo(sx(a.x),sy(a.y));ctx.lineTo(sx(b.x),sy(b.y));ctx.stroke();ctx.globalAlpha=1}
@@ -40,5 +41,5 @@ cv.onwheel=e=>{e.preventDefault();k=Math.min(4,Math.max(.3,k*(e.deltaY<0?1.1:.9)
 document.getElementById('zi').onclick=()=>k=Math.min(4,k*1.2);document.getElementById('zo').onclick=()=>k=Math.max(.3,k/1.2);
 document.getElementById('fit').onclick=fit;
 const tg=document.getElementById('tg');tg.onclick=()=>{show=!show;tg.setAttribute('aria-pressed',show);al=.5;fit()};
-document.getElementById('list').innerHTML=NT.map(n=>`<li><a href="note.html#${n.slug}">${n.title}</a> <span>${n.tags.map(t=>'#'+t).join(' ')}</span></li>`).join('');
+document.getElementById('list').innerHTML=NT.length?NT.map(n=>`<li><a href="note.html#${n.slug}">${n.title}</a> <span>${(n.tags||[]).map(t=>'#'+t).join(' ')}</span></li>`).join(''):'<li style="list-style:none">no notes kept yet.</li>';
 })();

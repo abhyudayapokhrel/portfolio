@@ -1,5 +1,42 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/main.css"><title>note</title></head><body class="desk-theme" data-title="note"><main><article id="a"></article></main>
 <script src="js/notes.js"></script><script src="js/shell.js"></script><script>
-const s=location.hash.slice(1),n=NOTES.find(x=>x.slug===s)||NOTES[0];document.title=n.title;
-a.innerHTML='<p class="eyebrow">'+n.date+'</p><h1 style="font-size:44px">'+n.title+'</h1><p class="sub">'+n.desc+'</p><p>'+n.body+'</p><p>'+n.tags.map(t=>'<span class="pill">#'+t+'</span>').join(' ')+'</p>';
-document.querySelectorAll('.tab.active a')[0].textContent=n.title;</script></body></html>
+(() => {
+  const notes = window.NOTES || [];
+  const slug = location.hash.slice(1);
+  if (!slug) {
+    location.replace('notes.html');
+    return;
+  }
+
+  const article = document.getElementById('a');
+  const activeTab = document.querySelector('.tab.active a');
+  const note = notes.find(x => x.slug === slug);
+
+  if (!note) {
+    document.title = 'note not found';
+    if (activeTab) activeTab.textContent = 'note';
+    article.innerHTML = '<p class="eyebrow">notes</p><h1 style="font-size:44px">note not found</h1><p class="sub">this note does not exist or has been removed.</p><p><a class="desk-back" href="notes.html">← all notes</a></p>';
+    return;
+  }
+
+  document.title = note.title;
+  if (activeTab) activeTab.textContent = note.title;
+
+  const related = (note.links || [])
+    .map(targetSlug => notes.find(x => x.slug === targetSlug))
+    .filter(Boolean);
+
+  article.innerHTML =
+    '<p><a class="desk-back note-back" href="notes.html">← all notes</a></p>' +
+    '<p class="eyebrow">' + (note.date || '') + '</p>' +
+    '<h1 style="font-size:44px">' + note.title + '</h1>' +
+    '<p class="sub">' + (note.desc || '') + '</p>' +
+    '<p>' + (note.body || '') + '</p>' +
+    ((note.tags && note.tags.length)
+      ? '<p>' + note.tags.map(t => '<span class="pill">#' + t + '</span>').join(' ') + '</p>'
+      : '') +
+    (related.length
+      ? '<div class="note-related"><p class="eyebrow">linked notes</p><ul>' + related.map(r => '<li><a href="note.html#' + r.slug + '">' + r.title + '</a></li>').join('') + '</ul></div>'
+      : '');
+})();
+</script></body></html>

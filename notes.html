@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/main.css"><title>notes</title></head><body class="desk-theme" data-title="notes"><main class="notes-page">
+<p class="eyebrow">personal archive</p>
+<h1>notes</h1>
+<p class="sub">fragments, essays, and ideas I have kept.</p>
+<div class="searchrow">
+  <button class="search" id="notes-search" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>search notes</span><kbd>/</kbd></button>
+  <a class="dotted" href="graph.html">view knowledge graph ↗</a>
+</div>
+<div class="note-filters" id="note-filters" aria-label="filter notes by tag"></div>
+<div class="grid" id="notes-grid"></div>
+</main>
+<script src="js/notes.js"></script><script src="js/shell.js"></script><script>
+(() => {
+  const notes = window.NOTES || [];
+  const grid = document.getElementById('notes-grid');
+  const filters = document.getElementById('note-filters');
+  const searchButton = document.getElementById('notes-search');
+  let activeTag = 'all';
+
+  if (searchButton && window.openPalette) {
+    searchButton.addEventListener('click', () => window.openPalette());
+  }
+
+  const allTags = [...new Set(notes.flatMap(n => n.tags || []))];
+
+  const renderFilters = () => {
+    if (!allTags.length) {
+      filters.innerHTML = '';
+      return;
+    }
+    const tags = ['all', ...allTags];
+    filters.innerHTML = tags
+      .map(tag => `<button class="btn" type="button" data-tag="${tag}" aria-pressed="${tag === activeTag}">${tag === 'all' ? 'all notes' : '#' + tag}</button>`)
+      .join('');
+    filters.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeTag = btn.dataset.tag;
+        renderFilters();
+        renderGrid();
+      });
+    });
+  };
+
+  const renderGrid = () => {
+    const visible = activeTag === 'all'
+      ? notes
+      : notes.filter(n => (n.tags || []).includes(activeTag));
+
+    if (!visible.length) {
+      grid.classList.add('is-empty');
+      grid.innerHTML = notes.length
+        ? '<div class="notes-empty"><strong>no notes match this tag</strong><p>try selecting another tag or clearing the filter.</p></div>'
+        : '<div class="notes-empty"><strong>no notes kept yet</strong><p>notes added to <code>js/notes.js</code> will appear here automatically.</p><a class="desk-back" href="desk.html">← back to desk</a></div>';
+      return;
+    }
+
+    grid.classList.remove('is-empty');
+    grid.innerHTML = visible.map(n => window.cardHTML(n)).join('');
+  };
+
+  renderFilters();
+  renderGrid();
+})();
+</script></body></html>
